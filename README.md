@@ -39,21 +39,6 @@ python -m hybrid_job_titles --game "<FINAL FANTASY XII THE ZODIAC AGE folder>" -
 
 Copy `dist/HybridJobTitles/mods` into the game folder. Python 3.10+, no other packages.
 
-## Naming philosophy
-
-1. **Classic Final Fantasy names when they fit both jobs.** Paladin is Knight + White Mage (holy knight), not
-   Knight + Archer. Sage is White + Black Mage, Dark Knight is Knight + Black Mage.
-2. **Hand-picked titles** for pairs with an obvious identity: Lancer + White Mage = **Valkyrie** (Kain's Holy
-   Dragoon, renamed to suit FFXII's military naming: Uhlan/Lancer instead of Dragoon, since there's no Jump).
-   Archer + White Mage = **Druid**, Archer + Lancer = **Hunter**, Knight + Shikari = **Duelist**.
-3. **Main characters' canon pairs get evocative titles, not other characters' iconic ones.** Vaan
-   (Shikari + Black Mage) = **Saboteur**; Penelo (White Mage + Monk) = **Dervish**, a dancer-mystic nod to her
-   later Dancer class. Iconic names like Dragoon are avoided so they don't read as a specific character.
-4. **Compound names when a name would stretch**, built from a part that evokes each job (Hexfist, Chronoblade).
-5. **Bushi keeps a Japanese title only where the word is widely known** (Shinobi, Ronin, Sohei). Its other
-   pairings get plain English titles.
-6. **No duplicates**, and only letters and spaces (upstream's label encoder in `job_labels.py` supports just those).
-
 In `data/job-titles.json`, pairs use **vanilla** job names (`Uhlan`); `renames` holds the displayed labels.
 
 ## Development
