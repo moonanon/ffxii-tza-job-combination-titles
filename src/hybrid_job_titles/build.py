@@ -3,7 +3,7 @@
     python -m hybrid_job_titles [--game "<FINAL FANTASY XII THE ZODIAC AGE folder>"] [--out dist]
 
 Always writes the Lua hook (x64/scripts/HybridJobTitles.lua) with the 66 titles from data/job-titles.json.
-With --game, also writes the job renames (Uhlan -> Lancer) as a patched menu_command.bin under
+With --game, also writes the job renames (Uhlan -> Lancer, Bushi -> Samurai) as a patched menu_command.bin under
 mods/deploy/ff12data/, read from your own FFXII_TZA.vbf.
 """
 from pathlib import Path
@@ -116,7 +116,7 @@ def main(argv=None):
         target.write_bytes(build_renames(args.game, data))
         print('wrote', target)
     else:
-        print('no --game: skipped the job renames (Uhlan -> Lancer)')
+        print('no --game: skipped the job renames (Uhlan -> Lancer, Bushi -> Samurai)')
 
 
 if __name__ == '__main__':

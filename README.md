@@ -4,7 +4,7 @@ A **text-only** mod for FINAL FANTASY XII THE ZODIAC AGE (PC). When a character 
 for the pair (Knight + White Mage → **Paladin**). The 12 vanilla jobs, license boards, abilities, stats and saves are
 untouched.
 
-**Scope:** hybrid job labels and job renames (Uhlan → **Lancer**). Nothing deeper.
+**Scope:** hybrid job labels and job renames (Uhlan → **Lancer**, Bushi → **Samurai**). Nothing deeper.
 
 ## Installing
 
@@ -28,9 +28,9 @@ needs the Visual C++ 2015–2022 runtime **14.40 or newer**; many Proton prefixe
 (`protontricks 595520 vcrun2022`), or copy a 14.40+ `msvcp140.dll`, `vcruntime140.dll` and `vcruntime140_1.dll`
 next to `FFXII_TZA.exe`. Proton also needs the launch option `WINEDLLOVERRIDES="dinput8=n,b" %command%`.
 
-### Optional: Uhlan → Lancer
+### Optional: job renames (Uhlan → Lancer, Bushi → Samurai)
 
-The rename patches one of the game's own text files, so it is built from your copy instead of shipped:
+The renames patch one of the game's own text files, so it is built from your copy instead of shipped:
 
 ```sh
 cd src
@@ -63,15 +63,15 @@ Every job lists all 11 partners, so each pair appears twice.
 | Pair | Title |
 |---|---|
 | Archer + Black Mage | Spellarrow |
-| Archer + Bushi | Bowmaster |
 | Archer + Foebreaker | Arbalist |
 | Archer + Knight | Warden |
 | Archer + Lancer | Hunter |
 | Archer + Machinist | Sniper |
 | Archer + Monk | Survivalist |
 | Archer + Red Battlemage | Rune Archer |
+| Archer + Samurai | Bowmaster |
 | Archer + Shikari | Ranger |
-| Archer + Time Battlemage | Chronoshot |
+| Archer + Time Battlemage | Marksman |
 | Archer + White Mage | Druid |
 
 ### Black Mage
@@ -79,46 +79,30 @@ Every job lists all 11 partners, so each pair appears twice.
 | Pair | Title |
 |---|---|
 | Black Mage + Archer | Spellarrow |
-| Black Mage + Bushi | Hexblade |
-| Black Mage + Foebreaker | Spellbreaker |
+| Black Mage + Foebreaker | Tyrant |
 | Black Mage + Knight | Dark Knight |
 | Black Mage + Lancer | Dark Lancer |
 | Black Mage + Machinist | Magitek Adept |
-| Black Mage + Monk | Hexfist |
+| Black Mage + Monk | Heretic |
 | Black Mage + Red Battlemage | Magus |
+| Black Mage + Samurai | Hexblade |
 | Black Mage + Shikari | Saboteur |
 | Black Mage + Time Battlemage | Warlock |
 | Black Mage + White Mage | Sage |
-
-### Bushi
-
-| Pair | Title |
-|---|---|
-| Bushi + Archer | Bowmaster |
-| Bushi + Black Mage | Hexblade |
-| Bushi + Foebreaker | Ronin |
-| Bushi + Knight | Retainer |
-| Bushi + Lancer | Halberdier |
-| Bushi + Machinist | Gunslinger |
-| Bushi + Monk | Sohei |
-| Bushi + Red Battlemage | Swordmage |
-| Bushi + Shikari | Shinobi |
-| Bushi + Time Battlemage | Chronodraw |
-| Bushi + White Mage | Holy Samurai |
 
 ### Foebreaker
 
 | Pair | Title |
 |---|---|
 | Foebreaker + Archer | Arbalist |
-| Foebreaker + Black Mage | Spellbreaker |
-| Foebreaker + Bushi | Ronin |
+| Foebreaker + Black Mage | Tyrant |
 | Foebreaker + Knight | Barbarian |
 | Foebreaker + Lancer | Ravager |
 | Foebreaker + Machinist | Artillerist |
-| Foebreaker + Monk | Brawler |
+| Foebreaker + Monk | Grappler |
 | Foebreaker + Red Battlemage | Warmage |
-| Foebreaker + Shikari | Reaver |
+| Foebreaker + Samurai | Ronin |
+| Foebreaker + Shikari | Marauder |
 | Foebreaker + Time Battlemage | Chronobreaker |
 | Foebreaker + White Mage | Crusader |
 
@@ -128,12 +112,12 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | Knight + Archer | Warden |
 | Knight + Black Mage | Dark Knight |
-| Knight + Bushi | Retainer |
 | Knight + Foebreaker | Barbarian |
 | Knight + Lancer | Cavalier |
 | Knight + Machinist | Musketeer |
 | Knight + Monk | Templar |
-| Knight + Red Battlemage | Mystic Knight |
+| Knight + Red Battlemage | Rune Knight |
+| Knight + Samurai | Retainer |
 | Knight + Shikari | Duelist |
 | Knight + Time Battlemage | Chrono Knight |
 | Knight + White Mage | Paladin |
@@ -144,12 +128,12 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | Lancer + Archer | Hunter |
 | Lancer + Black Mage | Dark Lancer |
-| Lancer + Bushi | Halberdier |
 | Lancer + Foebreaker | Ravager |
 | Lancer + Knight | Cavalier |
 | Lancer + Machinist | Gunner |
 | Lancer + Monk | Sentinel |
 | Lancer + Red Battlemage | Rune Lancer |
+| Lancer + Samurai | Halberdier |
 | Lancer + Shikari | Commando |
 | Lancer + Time Battlemage | Chrono Lancer |
 | Lancer + White Mage | Valkyrie |
@@ -160,14 +144,14 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | Machinist + Archer | Sniper |
 | Machinist + Black Mage | Magitek Adept |
-| Machinist + Bushi | Gunslinger |
 | Machinist + Foebreaker | Artillerist |
 | Machinist + Knight | Musketeer |
 | Machinist + Lancer | Gunner |
-| Machinist + Monk | Gunfist |
+| Machinist + Monk | Enforcer |
 | Machinist + Red Battlemage | Gunmage |
+| Machinist + Samurai | Gunslinger |
 | Machinist + Shikari | Gunblade |
-| Machinist + Time Battlemage | Jammer |
+| Machinist + Time Battlemage | Gadgeteer |
 | Machinist + White Mage | Medic |
 
 ### Monk
@@ -175,15 +159,15 @@ Every job lists all 11 partners, so each pair appears twice.
 | Pair | Title |
 |---|---|
 | Monk + Archer | Survivalist |
-| Monk + Black Mage | Hexfist |
-| Monk + Bushi | Sohei |
-| Monk + Foebreaker | Brawler |
+| Monk + Black Mage | Heretic |
+| Monk + Foebreaker | Grappler |
 | Monk + Knight | Templar |
 | Monk + Lancer | Sentinel |
-| Monk + Machinist | Gunfist |
+| Monk + Machinist | Enforcer |
 | Monk + Red Battlemage | Arcanefist |
+| Monk + Samurai | Warrior Monk |
 | Monk + Shikari | Shadowfist |
-| Monk + Time Battlemage | Chronofist |
+| Monk + Time Battlemage | Ascetic |
 | Monk + White Mage | Dervish |
 
 ### Red Battlemage
@@ -192,15 +176,31 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | Red Battlemage + Archer | Rune Archer |
 | Red Battlemage + Black Mage | Magus |
-| Red Battlemage + Bushi | Swordmage |
 | Red Battlemage + Foebreaker | Warmage |
-| Red Battlemage + Knight | Mystic Knight |
+| Red Battlemage + Knight | Rune Knight |
 | Red Battlemage + Lancer | Rune Lancer |
 | Red Battlemage + Machinist | Gunmage |
 | Red Battlemage + Monk | Arcanefist |
-| Red Battlemage + Shikari | Arcaneblade |
+| Red Battlemage + Samurai | Spellblade |
+| Red Battlemage + Shikari | Runeblade |
 | Red Battlemage + Time Battlemage | Oracle |
 | Red Battlemage + White Mage | Devout |
+
+### Samurai
+
+| Pair | Title |
+|---|---|
+| Samurai + Archer | Bowmaster |
+| Samurai + Black Mage | Hexblade |
+| Samurai + Foebreaker | Ronin |
+| Samurai + Knight | Retainer |
+| Samurai + Lancer | Halberdier |
+| Samurai + Machinist | Gunslinger |
+| Samurai + Monk | Warrior Monk |
+| Samurai + Red Battlemage | Spellblade |
+| Samurai + Shikari | Shinobi |
+| Samurai + Time Battlemage | Chronodraw |
+| Samurai + White Mage | Holy Samurai |
 
 ### Shikari
 
@@ -208,29 +208,29 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | Shikari + Archer | Ranger |
 | Shikari + Black Mage | Saboteur |
-| Shikari + Bushi | Shinobi |
-| Shikari + Foebreaker | Reaver |
+| Shikari + Foebreaker | Marauder |
 | Shikari + Knight | Duelist |
 | Shikari + Lancer | Commando |
 | Shikari + Machinist | Gunblade |
 | Shikari + Monk | Shadowfist |
-| Shikari + Red Battlemage | Arcaneblade |
+| Shikari + Red Battlemage | Runeblade |
+| Shikari + Samurai | Shinobi |
 | Shikari + Time Battlemage | Chronoblade |
-| Shikari + White Mage | Whiteblade |
+| Shikari + White Mage | Saintblade |
 
 ### Time Battlemage
 
 | Pair | Title |
 |---|---|
-| Time Battlemage + Archer | Chronoshot |
+| Time Battlemage + Archer | Marksman |
 | Time Battlemage + Black Mage | Warlock |
-| Time Battlemage + Bushi | Chronodraw |
 | Time Battlemage + Foebreaker | Chronobreaker |
 | Time Battlemage + Knight | Chrono Knight |
 | Time Battlemage + Lancer | Chrono Lancer |
-| Time Battlemage + Machinist | Jammer |
-| Time Battlemage + Monk | Chronofist |
+| Time Battlemage + Machinist | Gadgeteer |
+| Time Battlemage + Monk | Ascetic |
 | Time Battlemage + Red Battlemage | Oracle |
+| Time Battlemage + Samurai | Chronodraw |
 | Time Battlemage + Shikari | Chronoblade |
 | Time Battlemage + White Mage | Astrologian |
 
@@ -240,12 +240,12 @@ Every job lists all 11 partners, so each pair appears twice.
 |---|---|
 | White Mage + Archer | Druid |
 | White Mage + Black Mage | Sage |
-| White Mage + Bushi | Holy Samurai |
 | White Mage + Foebreaker | Crusader |
 | White Mage + Knight | Paladin |
 | White Mage + Lancer | Valkyrie |
 | White Mage + Machinist | Medic |
 | White Mage + Monk | Dervish |
 | White Mage + Red Battlemage | Devout |
-| White Mage + Shikari | Whiteblade |
+| White Mage + Samurai | Holy Samurai |
+| White Mage + Shikari | Saintblade |
 | White Mage + Time Battlemage | Astrologian |

@@ -1,7 +1,8 @@
 {
  "schemaVersion": 1,
  "renames": {
-  "Uhlan": "Lancer"
+  "Uhlan": "Lancer",
+  "Bushi": "Samurai"
  },
  "hybrids": [
   {
@@ -65,7 +66,7 @@
     "Archer",
     "Time Battlemage"
    ],
-   "title": "Chronoshot"
+   "title": "Marksman"
   },
   {
    "jobs": [
@@ -93,7 +94,7 @@
     "Black Mage",
     "Foebreaker"
    ],
-   "title": "Spellbreaker"
+   "title": "Tyrant"
   },
   {
    "jobs": [
@@ -114,7 +115,7 @@
     "Black Mage",
     "Monk"
    ],
-   "title": "Hexfist"
+   "title": "Heretic"
   },
   {
    "jobs": [
@@ -177,14 +178,14 @@
     "Bushi",
     "Monk"
    ],
-   "title": "Sohei"
+   "title": "Warrior Monk"
   },
   {
    "jobs": [
     "Bushi",
     "Red Battlemage"
    ],
-   "title": "Swordmage"
+   "title": "Spellblade"
   },
   {
    "jobs": [
@@ -233,7 +234,7 @@
     "Foebreaker",
     "Monk"
    ],
-   "title": "Brawler"
+   "title": "Grappler"
   },
   {
    "jobs": [
@@ -247,7 +248,7 @@
     "Foebreaker",
     "Shikari"
    ],
-   "title": "Reaver"
+   "title": "Marauder"
   },
   {
    "jobs": [
@@ -289,7 +290,7 @@
     "Knight",
     "Red Battlemage"
    ],
-   "title": "Mystic Knight"
+   "title": "Rune Knight"
   },
   {
    "jobs": [
@@ -324,7 +325,7 @@
     "Machinist",
     "Monk"
    ],
-   "title": "Gunfist"
+   "title": "Enforcer"
   },
   {
    "jobs": [
@@ -345,7 +346,7 @@
     "Machinist",
     "Time Battlemage"
    ],
-   "title": "Jammer"
+   "title": "Gadgeteer"
   },
   {
    "jobs": [
@@ -380,7 +381,7 @@
     "Monk",
     "Time Battlemage"
    ],
-   "title": "Chronofist"
+   "title": "Ascetic"
   },
   {
    "jobs": [
@@ -401,7 +402,7 @@
     "Red Battlemage",
     "Shikari"
    ],
-   "title": "Arcaneblade"
+   "title": "Runeblade"
   },
   {
    "jobs": [
@@ -443,7 +444,7 @@
     "Shikari",
     "White Mage"
    ],
-   "title": "Whiteblade"
+   "title": "Saintblade"
   },
   {
    "jobs": [
@@ -499,7 +500,7 @@
    "suffix": "breaker"
   },
   "Bushi": {
-   "style": "Japanese title only where widely known (Shinobi, Ronin, Sohei); plain English otherwise"
+   "style": "Japanese title only where widely known (Shinobi, Ronin); plain English otherwise"
   },
   "Knight": {
    "suffix": "Knight"
