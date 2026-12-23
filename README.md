@@ -54,6 +54,17 @@ In `data/job-titles.json`, pairs use **vanilla** job names (`Uhlan`); `renames` 
 
 Thanks to ffgriever for the FF12 External File Loader and LUA Loader.
 
+## Titles for Common Fan-"Canon" Job Pairings
+
+| Character | Jobs | Title |
+|---|---|---|
+| Ashe | Knight + Time Battlemage | **Astral Knight** |
+| Vaan | Shikari + Black Mage | **Saboteur** |
+| Balthier | Machinist + Lancer | **Corsair** |
+| Penelo | White Mage + Monk | **Dervish** |
+| Basch | Samurai + Foebreaker | **Ronin** |
+| Fran | Archer + Red Battlemage | **Rune Archer** |
+
 ## Combinations
 
 Every job lists all 11 partners, so each pair appears twice.
@@ -119,7 +130,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Knight + Red Battlemage | Rune Knight |
 | Knight + Samurai | Retainer |
 | Knight + Shikari | Duelist |
-| Knight + Time Battlemage | Chrono Knight |
+| Knight + Time Battlemage | Astral Knight |
 | Knight + White Mage | Paladin |
 
 ### Lancer
@@ -130,7 +141,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Lancer + Black Mage | Dark Lancer |
 | Lancer + Foebreaker | Ravager |
 | Lancer + Knight | Cavalier |
-| Lancer + Machinist | Gunner |
+| Lancer + Machinist | Corsair |
 | Lancer + Monk | Sentinel |
 | Lancer + Red Battlemage | Rune Lancer |
 | Lancer + Samurai | Halberdier |
@@ -146,7 +157,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Machinist + Black Mage | Magitek Adept |
 | Machinist + Foebreaker | Artillerist |
 | Machinist + Knight | Musketeer |
-| Machinist + Lancer | Gunner |
+| Machinist + Lancer | Corsair |
 | Machinist + Monk | Enforcer |
 | Machinist + Red Battlemage | Gunmage |
 | Machinist + Samurai | Gunslinger |
@@ -225,7 +236,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Time Battlemage + Archer | Marksman |
 | Time Battlemage + Black Mage | Warlock |
 | Time Battlemage + Foebreaker | Chronobreaker |
-| Time Battlemage + Knight | Chrono Knight |
+| Time Battlemage + Knight | Astral Knight |
 | Time Battlemage + Lancer | Chrono Lancer |
 | Time Battlemage + Machinist | Gadgeteer |
 | Time Battlemage + Monk | Ascetic |
