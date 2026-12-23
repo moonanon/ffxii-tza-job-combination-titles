@@ -124,10 +124,10 @@ Every job lists all 11 partners, so each pair appears twice.
 | Knight + Archer | Warden |
 | Knight + Black Mage | Dark Knight |
 | Knight + Foebreaker | Barbarian |
-| Knight + Lancer | Cavalier |
+| Knight + Lancer | Legionnaire |
 | Knight + Machinist | Musketeer |
 | Knight + Monk | Templar |
-| Knight + Red Battlemage | Rune Knight |
+| Knight + Red Battlemage | Mystic Knight |
 | Knight + Samurai | Retainer |
 | Knight + Shikari | Duelist |
 | Knight + Time Battlemage | Astral Knight |
@@ -140,7 +140,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Lancer + Archer | Hunter |
 | Lancer + Black Mage | Dark Lancer |
 | Lancer + Foebreaker | Ravager |
-| Lancer + Knight | Cavalier |
+| Lancer + Knight | Legionnaire |
 | Lancer + Machinist | Corsair |
 | Lancer + Monk | Sentinel |
 | Lancer + Red Battlemage | Rune Lancer |
@@ -188,7 +188,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Red Battlemage + Archer | Rune Archer |
 | Red Battlemage + Black Mage | Magus |
 | Red Battlemage + Foebreaker | Warmage |
-| Red Battlemage + Knight | Rune Knight |
+| Red Battlemage + Knight | Mystic Knight |
 | Red Battlemage + Lancer | Rune Lancer |
 | Red Battlemage + Machinist | Gunmage |
 | Red Battlemage + Monk | Arcanefist |
@@ -226,7 +226,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Shikari + Monk | Shadowfist |
 | Shikari + Red Battlemage | Runeblade |
 | Shikari + Samurai | Shinobi |
-| Shikari + Time Battlemage | Chronoblade |
+| Shikari + Time Battlemage | Trickster |
 | Shikari + White Mage | Saintblade |
 
 ### Time Battlemage
@@ -242,7 +242,7 @@ Every job lists all 11 partners, so each pair appears twice.
 | Time Battlemage + Monk | Ascetic |
 | Time Battlemage + Red Battlemage | Oracle |
 | Time Battlemage + Samurai | Chronodraw |
-| Time Battlemage + Shikari | Chronoblade |
+| Time Battlemage + Shikari | Trickster |
 | Time Battlemage + White Mage | Astrologian |
 
 ### White Mage
